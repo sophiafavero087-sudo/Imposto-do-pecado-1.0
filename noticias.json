@@ -1,18 +1,11 @@
 {
-  "updated": "24/12/2026 às 11:39",
+  "updated": "24/12/2026 às 12:37",
   "items": [
     {
       "titulo": "Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY29KRC16bUR2aXF5LTNLTUVBX3RYb0JXdDZKUlBTRi0zaEF3X05jN1N2aUNQdWszbG93X01rSnRqQ1VvRmlhTzRTUElObU9WaFlUeml6Y1JkZjRRSnYzNVBNcGgwSzZid3RZZE8yTjZvRGlma1Y3amlROHY1YmVZLWJqXzIzWVc2VHlNYlU3Z0JGM3dyWXVUb0VYZUxrcElSNC01ZVNHMFBjdkREOV83WFdhVGllVGRTSS1sVjZrWTU?oc=5",
-      "resumo": "Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros&nbsp;&nbsp;Agência BrasilEducação, Meio Ambiente e Centrão são entraves para Lula fechar mini...",
+      "resumo": "Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros&nbsp;&nbsp;Agência BrasilHomens são dois terços dos nomes anunciados por Lula para o 1º escal...",
       "fonte": "Agência Brasil",
-      "data": "Wed, 23 Dec 2026"
-    },
-    {
-      "titulo": "Dissensos se resolvem pela política e não pela barbárie, diz Gilmar após operação contra grupo que ameaçava incendiar STF",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZDV2azlxeWl3Y0RuT0RNeU5mR2hldWU2YkRsLVIzSENxOXhGSUwtdENpbTAwZ0JkaUo0WVZqV1pERjk0U01vM09NYUpTcDdIcC1La3FqUWpGZ1JjYXhzS0xJRVlfOElQeEVnTTlYNFFEVUZDZVRxMW45Q1pOb1RMaC1PQTJZN2NKVS1mbXpabWp3LVh0cDJOeUZETHZLTmlnWm5SbENKdXQ4OGh0TGhPdDBIdHZ6S1NKUlN3SUhBUVhFbU9VNHAyOFJjSm4zdDBHYjhEWU9mc0RVTHZ6SEExV0Z2cXE5NGxyalVuV1BBOFE?oc=5",
-      "resumo": "Dissensos se resolvem pela política e não pela barbárie, diz Gilmar após operação contra grupo que ameaçava incendiar STF&nbsp;&nbsp;CNN BrasilGilmar associa gr...",
-      "fonte": "CNN Brasil",
       "data": "Wed, 23 Dec 2026"
     },
     {
@@ -20,6 +13,13 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONXFNM2JZd2ZkNm1taGRWWG04Sjl2emFZcTllNUk4bDZBOWVDRUdhcGhzb3NuNmpCX2oyb2pKVHVzUlh1dUpNTjBoWmI5UUlxZm9xQ09mQXZvRUNfZ2otVUY3NlNVU0tFNXNYa3U0c3VzVE9uaUpRUVJndlFxb2pSenBKZ0tOSVlNWnlhbmIyaTdRRFZzWWZ5TDFxU1lnYnVfVDFRb0VPcUI?oc=5",
       "resumo": "Advogado de Lulinha será ministro da Justiça no governo Lula 4&nbsp;&nbsp;EstadãoMarco Aurélio de Carvalho será ministro da Justiça de Lula, dizem aliados&nbsp;...",
       "fonte": "Estadão",
+      "data": "Wed, 23 Dec 2026"
+    },
+    {
+      "titulo": "Dissensos se resolvem pela política e não pela barbárie, diz Gilmar após operação contra grupo que ameaçava incendiar STF",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZDV2azlxeWl3Y0RuT0RNeU5mR2hldWU2YkRsLVIzSENxOXhGSUwtdENpbTAwZ0JkaUo0WVZqV1pERjk0U01vM09NYUpTcDdIcC1La3FqUWpGZ1JjYXhzS0xJRVlfOElQeEVnTTlYNFFEVUZDZVRxMW45Q1pOb1RMaC1PQTJZN2NKVS1mbXpabWp3LVh0cDJOeUZETHZLTmlnWm5SbENKdXQ4OGh0TGhPdDBIdHZ6S1NKUlN3SUhBUVhFbU9VNHAyOFJjSm4zdDBHYjhEWU9mc0RVTHZ6SEExV0Z2cXE5NGxyalVuV1BBOFE?oc=5",
+      "resumo": "Dissensos se resolvem pela política e não pela barbárie, diz Gilmar após operação contra grupo que ameaçava incendiar STF&nbsp;&nbsp;CNN BrasilPCDF deflagra Ope...",
+      "fonte": "CNN Brasil",
       "data": "Wed, 23 Dec 2026"
     },
     {
@@ -32,8 +32,15 @@
     {
       "titulo": "Trabuco confirma nomes de sua equipe após reunião com Lula",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRnJ5Z0JVV3JsUlhEWHFDcTJwa3V0Nm1EdC1wQWRwMGpERnVoU0xzbWJsVFRmaGphSU1tRUxxV3Q5SUJSSkJPMjJ2ZFFqbzNvWVJ4ZzAzeEU1TTVJT2xNekFoVGpZcXFvYVI3c3BmOFlsOVNQT1FybDRtaGVlcnBqQkxISURsRERXZ0s2cENRdDhsOVh4TlBvbURNblg0ZVlNT2twUDUxS29Oc29ERlZvcU1mZlozVmFj0gHHAUFVX3lxTFBvTGxoX0VWMDdsYW0wSkQtdVo1bVV4d0NnT2lQR1EtZjJjVkM2YW93T0I5OUhEVWFubHVRZzVhbkp6eG9xQnFTdnlWX3lOcmpYMHoyNDUzdEFfLVBUZy16UFNCWXR2QnJIcTY2S0ctelluYTMtVnJUcldTcF9FUTM5LV9xVnpnQjQ4YThqaGdCZDBnUUQtVFhkNzFWMC1KOHBlQlR3NGR0NnZxTE9hcFNtQmQ3X21tRlc1ejcwb2NoNS12RE9ZRTg?oc=5",
-      "resumo": "Trabuco confirma nomes de sua equipe após reunião com Lula&nbsp;&nbsp;O GLOBOFHC escolheu a Fazenda; Bolsonaro, a reeleição. O que fará Lula?&nbsp;&nbsp;CNN Bra...",
+      "resumo": "Trabuco confirma nomes de sua equipe após reunião com Lula&nbsp;&nbsp;O GLOBOO que é keynesianismo, corrente econômica que influencia a escolhida de Trabuco par...",
       "fonte": "O GLOBO",
+      "data": "Wed, 23 Dec 2026"
+    },
+    {
+      "titulo": "Lula anuncia Rui Costa no Ministério de Minas e Energia",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU2dtRkM3dW1sTUI0djE5YmlCMFNPSWFkQjV2eGVQZW5zU2FpbUhxYUotQVhJQm5pRGxsNG16dUM5VWY4ek1CU3ZOeFZEby00VDVNRFJuY01RWjVfLTJLZlFlQ2I0Z2NwUFoyNVpVYi10Zm1EdzhRRkc1bVRtS2hldTJTb19QeEhVQktXN0l3TXprSXhhbmVSWkkwMWNfU0hYek1fN3NrNUZ6a29JZzlDdzdmcw?oc=5",
+      "resumo": "Lula anuncia Rui Costa no Ministério de Minas e Energia&nbsp;&nbsp;Agência BrasilRui Costa promete dedicação e compromisso com brasileiros após ser anunciado co...",
+      "fonte": "Agência Brasil",
       "data": "Wed, 23 Dec 2026"
     },
     {
@@ -51,13 +58,6 @@
       "data": "Wed, 23 Dec 2026"
     },
     {
-      "titulo": "Lula confirma Rui Costa no comando do Ministério de Minas e Energia",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWkwyVE5tWlRKMDEtR3pLaW5DWGhYZVVLRTdVMDU0RjhuNVVyNjE1Q2VKRjRyLXpuSUtZR21EeWliUGpzanZwOWJwSW94SjU4TW1yMEVxWWQ3Wl9PUkwzR1hfU3NpNWU2RUgwTHN3akNvLW5SR2FkcUYzQkZMak11R29XTVpEZlZOc1JHaWZCeTVWbGYzS2w1MHpfQU5yZkZDSlNHcllTYzlUUQ?oc=5",
-      "resumo": "Lula confirma Rui Costa no comando do Ministério de Minas e Energia&nbsp;&nbsp;CNN BrasilRui Costa promete dedicação e compromisso com brasileiros após ser anun...",
-      "fonte": "CNN Brasil",
-      "data": "Wed, 23 Dec 2026"
-    },
-    {
       "titulo": "Lula nomeia Gleisi para ministério do Desenvolvimento e Assistência Social; veja perfil da ministra",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMTJuUjQ2VEdGU3c0clppaDBrSTYtNWhfVW1PTFdaVUMxRm9QemRsRXYwSkdTcUZ4WnIzal9GYV9od0ZsdzZDdzVvY2Z6YkZmRm9aaGFOU2NyUXZ2YVNXQ21yX3d1MnNkNnlDVzVRNFV3VEZMLTZUUDFYUmdDaWxlUkxwdEhMQkdHWkFWR2hIc3VyYnhGU0lUVU1oczFuMDh1U0FTV0laeXFESllkR25QRUdtNy13SF91M0x0S0tzNjQxZEFRTFhHVdIB1wFBVV95cUxPNTFXME5kLUpjQmpBemcyd1B0bENEOXdmMmNHeURRVjUtZ2hidTg3aUFPa3RoWm9zTmh0YktXYUFvMU1lUW9OSGM5TTZ6VXlvMGVHVUxBME90YXBMVmhUcXhWcEJuMFp4SnNYMWxVMGlyMmRCc1RsbHZ2OEtFZ2pkVVVYTzVicGFfT05BTUZRSU5vcGpzZ3hmVC0tQVJBa1hLQk1ZSnhoYlRFWkRRR1ktNGpWT29TZ0hfNzBhenlCcEZudXB0c1lOMzRMblRVbkk5b042RE5YMA?oc=5",
       "resumo": "Lula nomeia Gleisi para ministério do Desenvolvimento e Assistência Social; veja perfil da ministra&nbsp;&nbsp;G1Wellington Dias deixará ministério para ser líd...",
@@ -65,10 +65,10 @@
       "data": "Wed, 23 Dec 2026"
     },
     {
-      "titulo": "Petista propõe fim das notas de R$ 50, R$ 100 e R$ 200",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMTAtRlBuMkpUMG5FMm1hY2hRR242SmxIdGZsSWdFUDAyME12RHBiRUNPOEdIU1FXeWxHeWpHTHE5MWxDeER2NFF4cVQ4RUE0MW9EOHFFc3VfbDFvZU5GeDZqOXZCVzBEQ1NXUlNwRlprTk8tZXBLbTNQUU1pbnM1a0NsVGd4RnhIdERtdndfQQ?oc=5",
-      "resumo": "Petista propõe fim das notas de R$ 50, R$ 100 e R$ 200&nbsp;&nbsp;Poder360Projeto de petista propõe fim das notas de cinquenta, cem e duzentos reais&nbsp;&nbsp;...",
-      "fonte": "Poder360",
+      "titulo": "Sorteio de gabinetes da Câmara coloca Lindbergh e Pavanato como vizinhos de porta; veja outros casos",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaGpjQTE5ckZmQm90akFGNl91amZtTnBKbXN2UHp3OUNCelJGcTNmZUpCcmJPT3ViSURrOVBQdUkwdm0zYzN0bl9vTHlJcm9aeUZFUHNHdlZjQjlfMVA2TThPcW12b1lfRHFHWGdnVXZaWVZfaDUweXlyazBIekhvZ1FDUzBDRGxCOXVKb3dtbzRER2FpNlRvbDR1M2lsY1h5MWdwN0pyd01MU2dCd0hnbElxeUxnS2N2UGpqa2ZBVWFCS0xqVHFWbTlYMTRqdw?oc=5",
+      "resumo": "Sorteio de gabinetes da Câmara coloca Lindbergh e Pavanato como vizinhos de porta; veja outros casos&nbsp;&nbsp;EstadãoEntenda como são distribuídos os gabinete...",
+      "fonte": "Estadão",
       "data": "Thu, 24 Dec 2026"
     },
     {
